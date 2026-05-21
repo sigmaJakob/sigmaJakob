@@ -9,7 +9,7 @@ Unity Developer • Game Programmer • Professional Project Moon games player
 </h3>
 
 <p align="center">
-I build games, experiment with mechanics, and create projects ranging from roguelikes to web pages.
+I build games, experiment with mechanics, and create projects
 </p>
 
 <hr>
@@ -18,7 +18,7 @@ I build games, experiment with mechanics, and create projects ranging from rogue
 
 <ul>
   <li>🔨 Building games in Unity</li>
-  <li>🕹️ Developing <b>???</b></li>
+  <li>🕹️ Developing <b>Clock in, An FBLA project</b></li>
   <li>📚 Learning more about procedural generation and gameplay systems</li>
   <li>🚀 Improving my programming skills through personal projects</li>
 </ul>
