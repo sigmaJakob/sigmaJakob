@@ -5,7 +5,7 @@
 <h1 align="center">Jakob Escueta</h1>
 
 <h3 align="center">
-Unity Developer • Game Programmer • Professional Project Moon games player
+Game Programmer • Professional Project Moon games player
 </h3>
 
 <p align="center">
@@ -17,10 +17,10 @@ I build games, experiment with mechanics, and create projects
 <h2>🎮 Current Focus</h2>
 
 <ul>
-  <li>🔨 Building games in Unity</li>
-  <li>🕹️ Developing <b>Clock in, An FBLA project</b></li>
-  <li>📚 Learning more about procedural generation and gameplay systems</li>
-  <li>🚀 Improving my programming skills through personal projects</li>
+  <li>  Building games in RPGMAKER XP</li>
+  <li>  Developing <b>Release, A side project game</b></li>
+  <li>  Learning more about procedural generation and gameplay systems</li>
+  <li>  Improving my programming skills through personal projects</li>
 </ul>
 
 <hr>
@@ -58,7 +58,6 @@ I build games, experiment with mechanics, and create projects
 <h2>🎯 Goals</h2>
 
 <ul>
-  <li>Learn advanced Unity systems</li>
+  <li>Develop a meaningful story game</li>
   <li>Build larger projects with cleaner architecture</li>
-  <li>Expand into multiplayer and AI systems</li>
 </ul>
